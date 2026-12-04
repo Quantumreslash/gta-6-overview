@@ -1,0 +1,3 @@
+# runtime pins for gta-6-overview (b7cm-1e35fe)
+click>=8,<9
+# page-b7cm-1e35fe
