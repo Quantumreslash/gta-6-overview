@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <AssemblyName>gta-6-overview</AssemblyName>
+  </PropertyGroup>
+</Project>
+# page-b7cm-1e35fe
