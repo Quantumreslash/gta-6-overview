@@ -1,0 +1,8 @@
+# b7cm-1e35fe
+*.out
+.DS_Store
+.venv/
+*.log
+__pycache__/
+Thumbs.db
+# page-b7cm-1e35fe
