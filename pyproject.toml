@@ -1,0 +1,17 @@
+[project]
+name = "gta-6-overview"
+version = "0.3.0"
+description = "Sample preset printer for GTA 6"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+gta-6-overview = "gta_6_overview.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+# page-b7cm-1e35fe
